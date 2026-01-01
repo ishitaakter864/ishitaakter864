@@ -1,0 +1,61 @@
+@media (max-width: 1199.98px) {
+  .hero-title {
+    font-size: 50px;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .section-hero {
+    padding: 130px 0 78px;
+  }
+
+  .hero-title {
+    font-size: 44px;
+  }
+
+  .hero-text {
+    font-size: 16px;
+  }
+
+  .demo-masonry {
+    column-count: 2;
+  }
+
+  .pricing-featured {
+    transform: none;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section {
+    padding: 72px 0;
+  }
+
+  .section-title {
+    font-size: 30px;
+  }
+
+  .section-hero {
+    padding: 120px 0 64px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .mockup-card-sm {
+    width: 68%;
+  }
+
+  .demo-masonry {
+    column-count: 1;
+  }
+
+  .cta-card {
+    padding: 24px;
+  }
+
+  .cta-title {
+    font-size: 26px;
+  }
+}
